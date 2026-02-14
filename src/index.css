@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Spline+Sans:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background-light text-text-main-light font-display transition-colors duration-300;
+  }
+
+  .dark body {
+    @apply bg-background-dark text-text-main-dark;
+  }
+}
+
+@layer utilities {
+  .glass-nav {
+    @apply bg-white/70 backdrop-blur-md border-b border-gray-200 supports-[backdrop-filter]:bg-white/60;
+  }
+
+  .dark .glass-nav {
+    @apply bg-background-dark/70 border-slate-700/50 supports-[backdrop-filter]:bg-background-dark/60;
+  }
+
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-primary to-violet-500;
+  }
+
+  .card-hover {
+    @apply transition-all duration-300 hover:-translate-y-1 hover:shadow-lg;
+  }
+
+  /* Scroll Reveal Animations */
+  .reveal {
+    opacity: 0;
+    transition: opacity 0.8s ease, transform 0.8s ease;
+  }
+
+  .reveal.reveal-visible {
+    opacity: 1;
+    transform: translate(0, 0) scale(1) !important;
+  }
+
+  .reveal-up {
+    transform: translateY(40px);
+  }
+
+  .reveal-left {
+    transform: translateX(-40px);
+  }
+
+  .reveal-right {
+    transform: translateX(40px);
+  }
+
+  .reveal-scale {
+    transform: scale(0.95);
+  }
+}

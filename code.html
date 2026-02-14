@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html class="scroll-smooth dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>MDD Digital Solution - Premium Digital Agency</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Spline+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#6366F1",
+                        "primary-dark": "#4f52c9",
+                        "background-light": "#0F172A", 
+                        "background-dark": "#0F172A",
+                        "surface-light": "#1E293B",
+                        "surface-dark": "#1E293B",
+                        "text-main": "#F8FAFC",
+                        "text-muted": "#94A3B8",
+                    },
+                    fontFamily: {
+                        "display": ["Spline Sans", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "2xl": "2rem", "full": "9999px"},
+                    boxShadow: {
+                        'soft': '0 4px 6px -1px rgba(0, 0, 0, 0.3), 0 2px 4px -1px rgba(0, 0, 0, 0.2)',
+                        'glow': '0 0 20px -5px rgba(99, 102, 241, 0.4)',
+                    }
+                },
+            },
+        }
+    </script>
+<style>.glass-nav {
+            background: rgba(15, 23, 42, 0.7);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border-bottom: 1px solid rgba(148, 163, 184, 0.1);
+        }
+        .bg-grid-pattern {
+            background-image: radial-gradient(rgba(99, 102, 241, 0.15) 1px, transparent 1px);
+            background-size: 40px 40px;
+        }
+        .text-gradient {
+            background: linear-gradient(135deg, #F8FAFC 0%, #6366F1 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }.hover-card-bg {
+             background: linear-gradient(145deg, #1e293b, #151e2e);
+        }
+    </style>
+</head>
+<body class="bg-background-dark text-text-main font-display antialiased selection:bg-primary/30 selection:text-white transition-colors duration-300">
+<nav class="fixed top-0 w-full z-50 glass-nav transition-all duration-300">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex justify-between items-center h-20">
+<div class="flex-shrink-0 flex items-center">
+<a class="flex items-center gap-2 group" href="#">
+<div class="w-10 h-10 rounded-lg bg-primary/20 flex items-center justify-center group-hover:bg-primary/30 transition-colors border border-primary/20">
+<span class="text-primary font-bold text-xl">M</span>
+</div>
+<span class="font-bold text-xl tracking-tight text-white">MDD<span class="text-primary">.</span></span>
+</a>
+</div>
+<div class="hidden md:flex items-center space-x-8">
+<a class="text-sm font-medium text-slate-300 hover:text-white hover:drop-shadow-[0_0_8px_rgba(255,255,255,0.5)] transition-all" href="#home">Home</a>
+<a class="text-sm font-medium text-slate-300 hover:text-white hover:drop-shadow-[0_0_8px_rgba(255,255,255,0.5)] transition-all" href="#services">Services</a>
+<a class="text-sm font-medium text-slate-300 hover:text-white hover:drop-shadow-[0_0_8px_rgba(255,255,255,0.5)] transition-all" href="#portfolio">Portfolio</a>
+<a class="px-5 py-2.5 rounded-full bg-white text-slate-900 text-sm font-medium hover:bg-slate-200 transition-all duration-300 shadow-[0_0_15px_rgba(255,255,255,0.1)] hover:shadow-[0_0_20px_rgba(255,255,255,0.3)]" href="#contact">Let's Talk</a>
+<button class="p-2 rounded-full hover:bg-slate-800 transition-colors text-slate-400 hover:text-white">
+<span class="material-icons-outlined text-xl">light_mode</span>
+</button>
+</div>
+<div class="md:hidden flex items-center">
+<button class="text-slate-300 hover:text-white focus:outline-none">
+<span class="material-icons-outlined text-2xl">menu</span>
+</button>
+</div>
+</div>
+</div>
+</nav>
+<section class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden" id="home">
+<div class="absolute inset-0 bg-grid-pattern opacity-[0.4] pointer-events-none"></div>
+<div class="absolute top-0 right-0 w-1/2 h-1/2 bg-gradient-to-br from-primary/20 to-transparent rounded-full blur-[100px] -translate-y-1/2 translate-x-1/4 pointer-events-none"></div>
+<div class="absolute bottom-0 left-0 w-1/3 h-1/3 bg-gradient-to-tr from-purple-500/20 to-transparent rounded-full blur-[100px] translate-y-1/4 -translate-x-1/4 pointer-events-none"></div>
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+<div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-surface-dark border border-slate-700/50 text-primary text-sm font-medium mb-8 animate-[fadeIn_0.5s_ease-out] shadow-lg shadow-black/20">
+<span class="relative flex h-2 w-2">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
+</span>
+            Available for new projects
+        </div>
+<h1 class="text-5xl md:text-7xl font-bold tracking-tight mb-6 leading-[1.1] text-white">
+            Elevating Brands <br class="hidden md:block"/>
+<span class="text-gradient">Digitally</span>
+</h1>
+<p class="mt-4 max-w-2xl mx-auto text-xl text-slate-400 mb-10 leading-relaxed">
+            We craft high-converting web designs and social growth strategies tailored for ambitious startups looking to scale.
+        </p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+<a class="group relative px-8 py-4 bg-gradient-to-r from-primary to-[#8B5CF6] text-white rounded-xl font-semibold text-lg shadow-[0_0_20px_rgba(99,102,241,0.3)] hover:shadow-[0_0_30px_rgba(139,92,246,0.5)] hover:-translate-y-0.5 transition-all duration-300 overflow-hidden" href="#contact">
+<span class="relative z-10 flex items-center gap-2">
+                    Start Project 
+                    <span class="material-icons-outlined text-lg group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</span>
+<div class="absolute inset-0 bg-white/20 translate-y-full group-hover:translate-y-0 transition-transform duration-300"></div>
+</a>
+<a class="px-8 py-4 bg-slate-800/50 backdrop-blur-sm text-white border border-slate-700 rounded-xl font-semibold text-lg hover:bg-slate-800 hover:border-primary/50 hover:text-primary transition-all duration-300" href="#portfolio">
+                View Our Work
+            </a>
+</div>
+<div class="mt-20 pt-10 border-t border-slate-800/60 grid grid-cols-2 md:grid-cols-4 gap-8">
+<div>
+<div class="text-3xl font-bold text-white">120+</div>
+<div class="text-sm text-slate-500 font-medium">Projects Completed</div>
+</div>
+<div>
+<div class="text-3xl font-bold text-white">98%</div>
+<div class="text-sm text-slate-500 font-medium">Client Satisfaction</div>
+</div>
+<div>
+<div class="text-3xl font-bold text-white">4.9/5</div>
+<div class="text-sm text-slate-500 font-medium">Average Rating</div>
+</div>
+<div>
+<div class="text-3xl font-bold text-white">5+</div>
+<div class="text-sm text-slate-500 font-medium">Years Experience</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-24 bg-[#0B1120] relative" id="services"> 
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center max-w-3xl mx-auto mb-16">
+<h2 class="text-3xl md:text-4xl font-bold text-white mb-4">Crafted for Growth</h2>
+<p class="text-lg text-slate-400">Comprehensive digital solutions designed to take your brand to the next level.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+<div class="group bg-surface-dark p-8 rounded-2xl shadow-lg shadow-black/20 hover:shadow-primary/20 transition-all duration-300 hover:-translate-y-2 border border-slate-800 hover:border-primary/30">
+<div class="w-14 h-14 rounded-xl bg-blue-500/10 text-blue-400 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300 border border-blue-500/20">
+<span class="material-icons-outlined text-3xl">devices</span>
+</div>
+<h3 class="text-xl font-bold text-white mb-3">Web Design</h3>
+<p class="text-slate-400 leading-relaxed text-sm">
+                    Modern, responsive websites built with clean code and focused on user experience and conversion.
+                </p>
+</div>
+<div class="group bg-surface-dark p-8 rounded-2xl shadow-lg shadow-black/20 hover:shadow-primary/20 transition-all duration-300 hover:-translate-y-2 border border-slate-800 hover:border-primary/30">
+<div class="w-14 h-14 rounded-xl bg-purple-500/10 text-purple-400 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300 border border-purple-500/20">
+<span class="material-icons-outlined text-3xl">share</span>
+</div>
+<h3 class="text-xl font-bold text-white mb-3">Social Media</h3>
+<p class="text-slate-400 leading-relaxed text-sm">
+                    Strategic content planning and management to grow your community and engagement organically.
+                </p>
+</div>
+<div class="group bg-surface-dark p-8 rounded-2xl shadow-lg shadow-black/20 hover:shadow-primary/20 transition-all duration-300 hover:-translate-y-2 border border-slate-800 hover:border-primary/30">
+<div class="w-14 h-14 rounded-xl bg-pink-500/10 text-pink-400 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300 border border-pink-500/20">
+<span class="material-icons-outlined text-3xl">movie_creation</span>
+</div>
+<h3 class="text-xl font-bold text-white mb-3">Video Editing</h3>
+<p class="text-slate-400 leading-relaxed text-sm">
+                    High-quality video production for reels, shorts, and promotional content that grabs attention.
+                </p>
+</div>
+<div class="group bg-surface-dark p-8 rounded-2xl shadow-lg shadow-black/20 hover:shadow-primary/20 transition-all duration-300 hover:-translate-y-2 border border-slate-800 hover:border-primary/30">
+<div class="w-14 h-14 rounded-xl bg-orange-500/10 text-orange-400 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300 border border-orange-500/20">
+<span class="material-icons-outlined text-3xl">trending_up</span>
+</div>
+<h3 class="text-xl font-bold text-white mb-3">Digital Marketing</h3>
+<p class="text-slate-400 leading-relaxed text-sm">
+                    Data-driven campaigns across PPC and SEO to drive qualified traffic and maximize ROI.
+                </p>
+</div>
+</div>
+</div>
+</section>
+<section class="py-24 bg-background-dark" id="portfolio">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
+<div class="max-w-2xl">
+<h2 class="text-3xl md:text-4xl font-bold text-white mb-4">Selected Works</h2>
+<p class="text-lg text-slate-400">A showcase of our recent digital partnerships and creative outputs.</p>
+</div>
+<a class="inline-flex items-center gap-2 text-primary font-semibold hover:text-white transition-colors" href="#">
+                View All Projects <span class="material-icons-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<div class="group relative rounded-2xl overflow-hidden aspect-[4/3] lg:row-span-2 cursor-pointer border border-slate-800">
+<img alt="Minimalist modern dashboard interface design dark mode" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 opacity-80 group-hover:opacity-100" data-alt="Modern minimalist dashboard interface on a laptop screen" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCbePZzpUOFGejCUrbrEMZgYFVrYtelNnrM3nzo61kkyicBCFW7l2MgGVQN1UIusoHpW-gaYXgf-ZoNkD122afqUIOVtZWbkPYztgHWB6qSg9NFoW3GhagMyfSKfsmQ7OH2DdaizWAM-EwzpmD0NhFBLMZApZb_xcbXuUiC-9N8DcMPy1cSbWzN-iukEk0cf_EdYj7psUdfzdws-zzxaDkLu2b6zELQpUA4APK5kdTjj1Iv2_vg5KErVqWk3M7hIoSYdKjSvLvPEh-c"/>
+<div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-900/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-8">
+<span class="text-primary text-sm font-semibold mb-2">Web Application</span>
+<h3 class="text-white text-2xl font-bold">FinTech Dashboard</h3>
+</div>
+</div>
+<div class="group relative rounded-2xl overflow-hidden aspect-[3/4] cursor-pointer border border-slate-800">
+<img alt="Smartphone showing a sleek mobile app interface" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 opacity-80 group-hover:opacity-100" data-alt="Smartphone displaying a modern fitness tracking application" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBWYGIz_Rg--tZ9GsOwuz8e75upefu05rjPq_pPktsLXNtHGPnaLLSnnOjBYTilvJrWxOAs83W302JDz1O7CyQAlswmIV9voQkJC4thWC99GSpQu10qyU9XdPJIZ_UvkpKhN3mvYkQcY7dQx46zTBDzucE2lpoq8ihvuPitfRjZzxDr5cdPZaeA4dUNtWBMeE1XVvhtJJJWtr5cqKehGG3KRyhKrva0HZBUTzw5V0KVSXeMzsRo2DBOPC7azXlYukaBdl_T0lZN-O_I"/>
+<div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-900/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-8">
+<span class="text-primary text-sm font-semibold mb-2">Mobile App</span>
+<h3 class="text-white text-xl font-bold">Health Tracker</h3>
+</div>
+</div>
+<div class="group relative rounded-2xl overflow-hidden aspect-square cursor-pointer border border-slate-800">
+<img alt="Abstract colorful gradient pattern for social media branding" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 opacity-80 group-hover:opacity-100" data-alt="Colorful abstract gradient texture for brand identity" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCCwenXJV5bJxwt6MXn7l6XlzHWeJhPgRJfT5R8PikshxskhbLM8CRmKfmUMf3WisbQIU6kKka5S-Xkoerew7G0C195rKzh28pMiHMjP1jGtlvNSYLmemj72rlefF4ayx79iPVMHyLeRXBPSxB1rOkQtcjp-rpu7lcdBJStb69S1K9CKIUYoePi-p5qAigC19KC6DC0MoUMJjJ7kcgSTRGMP6ZHtNOCLoER9mZBqhLAM2NO4nRqj3EMBEdpHY13yUNDZeF_k7gHCDw9"/>
+<div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-900/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-8">
+<span class="text-primary text-sm font-semibold mb-2">Branding</span>
+<h3 class="text-white text-xl font-bold">Neon Identity</h3>
+</div>
+</div>
+<div class="group relative rounded-2xl overflow-hidden aspect-square lg:col-span-1 cursor-pointer border border-slate-800">
+<img alt="Minimalist white product photography of a smart watch" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 opacity-80 group-hover:opacity-100" data-alt="Clean minimalist product photography for e-commerce" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC8tVsboEqB4Tkb3sk1GU7Gfp7txsvpMHanwVs252yheLNCxDoNTzKVGNOU-cxa-qVSZCGq_tq2PpzkWil491O-m5jlHoz8nViEDrNjtxnzcSJCztPvO5heh4ymk41js0S1BpZb-t_fFPyrSIGA-px_6GiNKAv9Bu4V45RM3rhtij6ERoDQZpfcLA5uL-kDFwSKSG7uyTKK9Axx3lw3qyyqa93e9b8nRG6BBuL7B6Bw3fj7C2j8nJtjbyD4tboAWZexSxkAa462LWaW"/>
+<div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-900/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-8">
+<span class="text-primary text-sm font-semibold mb-2">E-commerce</span>
+<h3 class="text-white text-xl font-bold">Tech Store</h3>
+</div>
+</div>
+<div class="group relative rounded-2xl overflow-hidden aspect-[4/3] cursor-pointer border border-slate-800">
+<img alt="Cinematic camera shot of a city street at night" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 opacity-80 group-hover:opacity-100" data-alt="Cinematic urban night scene for video production reel" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAfKz5KlCuCOjjICt7Mwis-6j7B_h2MqxVYtFXsUkMSOsjND61jwfyrWO2TGUkPcpNwTBE59djqNfTr-R7CWFrBnjyeMoyFfWdSdR3_aPk6ortK9sMw3RJeOzUYYdkDAy5XQGz7LmR6fv3Wy1EKsoXXH_P9qDYwRFYENre9YLppejga5vQ3ZqeuiSDCaIeZZz1i3u_Wd4oNb91qym63lkIBe6zfBM5XjQyMXEQ5QSA2UUeVdHdPVUIhFeF6aszmxL3CRoPgkUZ2FI6c"/>
+<div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-900/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-8">
+<span class="text-primary text-sm font-semibold mb-2">Video Production</span>
+<h3 class="text-white text-xl font-bold">Urban Stories Reel</h3>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-24 relative overflow-hidden" id="contact">
+<div class="absolute inset-0 bg-gradient-to-r from-slate-900 to-slate-800 -skew-y-3 scale-110 origin-bottom-right z-0 border-t border-slate-800"></div>
+<div class="absolute inset-0 bg-grid-pattern opacity-[0.2] pointer-events-none z-0"></div>
+<div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+<h2 class="text-4xl md:text-5xl font-bold text-white mb-6">Ready to amplify your digital presence?</h2>
+<p class="text-xl text-slate-300 mb-10 max-w-2xl mx-auto">Let's collaborate to build something extraordinary. Our team is ready to turn your vision into reality.</p>
+<form class="max-w-md mx-auto bg-surface-dark p-2 rounded-xl shadow-2xl shadow-black/50 border border-slate-700 flex flex-col sm:flex-row gap-2">
+<input class="flex-1 bg-transparent border-none focus:ring-0 text-white placeholder-slate-500 px-4 py-3" placeholder="Enter your email address" required="" type="email"/>
+<button class="px-6 py-3 bg-gradient-to-r from-primary to-[#8B5CF6] hover:shadow-[0_0_15px_rgba(99,102,241,0.5)] text-white font-semibold rounded-lg transition-all whitespace-nowrap" type="submit">
+                Let's Talk
+            </button>
+</form>
+<p class="text-xs text-slate-500 mt-4">No spam, just results. We respect your privacy.</p>
+</div>
+</section>
+<footer class="bg-[#0B1120] border-t border-slate-800 pt-16 pb-8">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+<div class="col-span-1 md:col-span-1">
+<a class="flex items-center gap-2 mb-4" href="#">
+<div class="w-8 h-8 rounded bg-primary flex items-center justify-center text-white font-bold">M</div>
+<span class="font-bold text-lg text-white">MDD Digital</span>
+</a>
+<p class="text-slate-400 text-sm leading-relaxed">
+                    Helping startups and brands navigate the digital landscape with premium design and strategy.
+                </p>
+</div>
+<div>
+<h4 class="font-bold text-white mb-4">Services</h4>
+<ul class="space-y-2 text-sm text-slate-400">
+<li><a class="hover:text-primary transition-colors" href="#">Web Design</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Social Media</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Video Editing</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Digital Marketing</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold text-white mb-4">Company</h4>
+<ul class="space-y-2 text-sm text-slate-400">
+<li><a class="hover:text-primary transition-colors" href="#">About Us</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Careers</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Blog</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Contact</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold text-white mb-4">Connect</h4>
+<div class="flex space-x-4">
+<a class="w-10 h-10 rounded-full bg-slate-800 border border-slate-700 flex items-center justify-center text-slate-400 hover:bg-primary hover:border-primary hover:text-white transition-all" href="#">
+<span class="text-sm font-bold">In</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-slate-800 border border-slate-700 flex items-center justify-center text-slate-400 hover:bg-primary hover:border-primary hover:text-white transition-all" href="#">
+<span class="text-sm font-bold">Tw</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-slate-800 border border-slate-700 flex items-center justify-center text-slate-400 hover:bg-primary hover:border-primary hover:text-white transition-all" href="#">
+<span class="text-sm font-bold">Ig</span>
+</a>
+</div>
+</div>
+</div>
+<div class="border-t border-slate-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-sm text-slate-500">© 2023 MDD Digital Solution. All rights reserved.</p>
+<div class="flex gap-6 text-sm text-slate-500">
+<a class="hover:text-primary transition-colors" href="#">Privacy Policy</a>
+<a class="hover:text-primary transition-colors" href="#">Terms of Service</a>
+</div>
+</div>
+</div>
+</footer>
+
+</body></html>
